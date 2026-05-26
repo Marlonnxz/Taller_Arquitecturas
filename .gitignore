@@ -1,0 +1,32 @@
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+staticfiles/
+.env
+venv/
+.venv/
+env/
+
+# Angular
+node_modules/
+/dist/
+/.angular/
+.sourcemaps
+.chrome
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+Thumbs.db
+db.db
+Desktop.ini
+.DS_Store
